@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suzhou Museum Audio Map</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1 id="appTitle"></h1>
+      <p id="appSubtitle"></p>
+    </div>
+    <div class="controls" aria-label="controls">
+      <div class="segmented" aria-label="language">
+        <button id="langZh" type="button">中文</button>
+        <button id="langEn" class="active" type="button">EN</button>
+      </div>
+      <div class="zoom" aria-label="zoom">
+        <button id="zoomOut" type="button" aria-label="zoom out">-</button>
+        <button id="zoomValue" type="button">100%</button>
+        <button id="zoomIn" type="button" aria-label="zoom in">+</button>
+      </div>
+    </div>
+  </header>
+  <main class="layout">
+    <section class="map-wrap" aria-label="museum map">
+      <div class="map-scroll">
+        <div class="map-frame" id="mapFrame">
+          <img id="mapImage" alt="Suzhou Museum map">
+          <div class="hotspots" id="hotspots"></div>
+        </div>
+      </div>
+    </section>
+    <aside class="side">
+      <div class="side-head">
+        <p class="kicker" id="roomMeta"></p>
+        <h2 id="roomTitle"></h2>
+      </div>
+      <div class="list" id="entryList"></div>
+    </aside>
+  </main>
+  <script src="assets/app.js"></script>
+</body>
+</html>
